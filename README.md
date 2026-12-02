@@ -1,219 +1,162 @@
+ <div align="center">
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090B,50:18132B,100:312E81&text=JACOB%20THOMAS&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=BUILDING%20IDEAS%20INTO%20REALITY&descAlignY=58&descSize=15"/>
-
-### Hey there! I'm Jacob 👋
-
-**Computer Science Student | Developer | Tech Enthusiast**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Full+Stack+Development+Enthusiast;Building+Real-World+Applications;Exploring+AI+%26+Machine+Learning;Always+Learning.+Always+Building." />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,45:111827,100:312E81&height=250&section=header&text=JACOB%20THOMAS&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=ENGINEERING%20DIGITAL%20EXPERIENCES&descSize=16&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/Jacob-droid-crypto">
-<img src="https://img.shields.io/badge/GitHub-Profile-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/jacob-thomas-455ba8325/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="mailto:jacobthomassjcet@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Computer+Science+Student.;Full+Stack+Developer+in+Progress.;Building+Products%2C+Not+Just+Projects.;Curiosity+%E2%86%92+Code+%E2%86%92+Creation." />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-111111?style=for-the-badge&logo=github)](https://github.com/Jacob-droid-crypto)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-111111?style=for-the-badge&logo=vercel)](https://future-fs-01-omega-flax.vercel.app/)
+[![Email](https://img.shields.io/badge/Contact-Let's%20connect-111111?style=for-the-badge&logo=gmail)](mailto:jacobthomassjcet@gmail.com)
 
 </div>
 
----
+<br/>
 
-## `01` — About Me
+## ABOUT / 01
 
-<img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/212750729-f885d459-edf5-4c86-b35c-61c9af5b5d75.gif"/>
+> I don't just want to write code. I want to build things that make a difference.
 
-Hey! I'm **Jacob Thomas**, a Computer Science and Engineering student from Kerala, India.
+I'm **Jacob Thomas**, a Computer Science and Engineering student from Kerala, India, passionate about software engineering, modern web technologies and solving real-world problems through technology.
 
-I'm passionate about software development and enjoy turning ideas into practical applications.
+Currently exploring the intersection of full-stack development, intelligent systems and creative problem-solving.
 
-- 🎓 B.Tech Computer Science Student
-- 💻 Interested in Full Stack Development
-- 🚀 Building real-world software projects
-- 🤖 Exploring AI & Machine Learning
-- 🌱 Currently improving my Java and development skills
-- 🎯 Working towards becoming a Full Stack AI Engineer
+<br/>
 
-<br clear="right"/>
+| FOCUS | DIRECTION |
+|:---|:---|
+| `01` Development | Full Stack Engineering |
+| `02` Exploration | AI & Machine Learning |
+| `03` Foundation | Java · C · Python |
+| `04` Philosophy | Learn. Build. Improve. |
 
----
+<br/>
 
-## `02` — Tech Stack
+## TECH ARSENAL / 02
 
-**Languages**
+**LANGUAGES**
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,java,python,javascript" />
-</p>
+<img src="https://skillicons.dev/icons?i=c,java,python,javascript&theme=dark" />
 
-**Web Development & Backend**
+**FRONTEND & BACKEND**
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark" />
 
-**Database & Tools**
+**DATABASES & TOOLS**
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,vercel" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,vercel&theme=dark" />
 
----
+<br/>
 
-## `03` — Featured Projects
+## SELECTED WORK / 03
 
-A few things I've been working on.
+A collection of ideas turned into applications.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 Chartered Mentor
+### 01 — CHARTERED MENTOR
 
 **Institutional Attendance & Mentoring Platform**
 
-A working platform designed to simplify student attendance and mentoring management.
+A live platform built to modernize student attendance and institutional management.
 
-- QR-based check-in/check-out
-- Wi-Fi and location verification
+- QR-based attendance check-in and check-out
+- Wi-Fi and location-based verification
 - Student and mentor dashboards
-- Study-hour analytics
-- Fee and academic management
+- Study-hour tracking and analytics
+- Academic and fee management
 
-`React` `Node.js` `Express` `MongoDB`
+`REACT` `NODE.JS` `EXPRESS` `MONGODB`
 
-</td>
-<td width="50%" valign="top">
-
-### 💼 Mini CRM
-
-**Full Stack Customer Management**
-
-A mini CRM application developed as part of my full-stack development journey.
-
-- Customer management
-- Organized data handling
-- Full-stack application development
-
-`JavaScript` `Full Stack`
-
-<br/>
-
-<a href="https://github.com/Jacob-droid-crypto/FUTURE_FS_02">↗ View Repository</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📝 Modern Notes App
-
-**Simple & Modern Note Management**
-
-A modern application built to create and manage notes with a clean user experience.
-
-`Web Development`
-
-<br/>
-
-<a href="https://github.com/Jacob-droid-crypto/Modern-Notes-App">↗ View Repository</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Developer Portfolio
-
-**Personal Portfolio Website**
-
-A portfolio website showcasing my development journey, skills and projects.
-
-- Responsive interface
-- Project showcase
-- Modern UI
-
-`HTML` `CSS` `JavaScript`
-
-<br/>
-
-<a href="https://future-fs-01-omega-flax.vercel.app/">↗ Live Website</a> · <a href="https://github.com/Jacob-droid-crypto/FUTURE_FS_01">Source Code</a>
-
-</td>
-</tr>
-</table>
+**A real-world product designed for actual institutional use.**
 
 ---
 
-## `04` — Currently Exploring
+### 02 — MODERN NOTES
 
-- ⚡ Advanced Full Stack Development
-- ☕ Java Programming
-- 🧠 Artificial Intelligence & Machine Learning
-- 🖥️ Data Structures & Algorithms
-- 🔧 Building scalable software applications
+**A cross-platform note-taking experience**
+
+A modern notes application built with React Native and Expo, featuring a clean interface and persistent local storage.
+
+- Create, edit, delete and pin notes
+- Real-time search
+- Dark and light themes
+- SQLite data persistence
+
+`REACT NATIVE` `EXPO` `ZUSTAND` `SQLITE`
+
+[↗ EXPLORE PROJECT](https://github.com/Jacob-droid-crypto/Modern-Notes-App)
 
 ---
 
-## `05` — GitHub Analytics
+### 03 — MINI CRM
+
+**Customer Management Application**
+
+A full-stack development project focused on organizing customer information and building practical management workflows.
+
+`FULL STACK` `JAVASCRIPT`
+
+[↗ EXPLORE PROJECT](https://github.com/Jacob-droid-crypto/FUTURE_FS_02)
+
+---
+
+### 04 — DEVELOPER PORTFOLIO
+
+**My digital space on the web**
+
+A personal portfolio showcasing my work, development journey and projects.
+
+`HTML` `CSS` `JAVASCRIPT`
+
+[↗ LIVE EXPERIENCE](https://future-fs-01-omega-flax.vercel.app/) · [SOURCE CODE](https://github.com/Jacob-droid-crypto/FUTURE_FS_01)
+
+<br/>
+
+## BEYOND THE CODE / 04
+
+Currently investing time in:
+
+- Building scalable full-stack applications.
+- Improving problem-solving with Java and DSA.
+- Exploring Artificial Intelligence and Machine Learning.
+- Learning better software architecture and development practices.
+
+<br/>
+
+## GITHUB / 05
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jacob-droid-crypto&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Jacob-droid-crypto&show_icons=true&hide_border=true&bg_color=080B12&title_color=A78BFA&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" width="49%"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacob-droid-crypto&layout=compact&theme=github_dark&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacob-droid-crypto&layout=compact&hide_border=true&bg_color=080B12&title_color=A78BFA&text_color=C9D1D9" width="49%"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=Jacob-droid-crypto&theme=dark&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
+<img src="https://streak-stats.demolab.com?user=Jacob-droid-crypto&hide_border=true&background=080B12&ring=A78BFA&fire=818CF8&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=777777" width="75%"/>
 
 </div>
-
----
-
-## `06` — Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jacob-droid-crypto&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=ffffff&area=true&hide_border=true"/>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Jacob-droid-crypto/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## `07` — Let's Connect
-
-I'm always interested in connecting with developers, collaborating on projects and learning new technologies.
+## CONNECT / 06
 
 <div align="center">
 
-<a href="https://github.com/Jacob-droid-crypto">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/jacob-thomas-455ba8325/">
-<img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="mailto:jacobthomassjcet@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+**Have an idea? Let's build something meaningful.**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/Jacob-droid-crypto)
+[![Email](https://img.shields.io/badge/EMAIL-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jacobthomassjcet@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000)](https://future-fs-01-omega-flax.vercel.app/)
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jacob-droid-crypto&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:111827,100:050505&height=130&section=footer" width="100%"/>
 
-<br/><br/>
-
-**"Great things are built one line of code at a time."**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:18132B,100:09090B&height=120&section=footer"/>
+<sub>DESIGNED WITH INTENT · BUILT WITH CURIOSITY · JACOB THOMAS © 2026</sub>
 
 </div>
-
