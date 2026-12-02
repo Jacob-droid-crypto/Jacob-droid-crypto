@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,40:21133D,100:6D28D9&height=220&section=header&text=JACOB%20THOMAS&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=58&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,40:21133D,100:6D28D9\&height=220\&section=header\&text=JACOB%20THOMAS\&fontSize=58\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST\&descAlignY=58\&descSize=14)" width="100%"/>
 
@@ -61,9 +61,7 @@ Hey! I'm **Jacob Thomas**, a Computer Science and Engineering student from Keral
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
 \<h3 align="center">🎓 Chartered Mentor\</h3>
 
@@ -79,14 +77,11 @@ An institutional attendance and mentoring platform.
 
 **Tech:** React, Node.js, Express, MongoDB
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 \<h3 align="center">📝 Modern Notes App\</h3>
 
-\<div align="center">
-\<img src="[https://img.shields.io/badge/PROJECT-MY%20WORK-7C3AED?style=flat-square](https://img.shields.io/badge/PROJECT-MY%20WORK-7C3AED?style=flat-square)"/>
-\</div>
+\<div align="center"> \<img src="[https://img.shields.io/badge/PROJECT-MY%20WORK-7C3AED?style=flat-square](https://img.shields.io/badge/PROJECT-MY%20WORK-7C3AED?style=flat-square)"/> \</div>
 
 A modern note-taking application focused on a clean user experience.
 
@@ -98,11 +93,9 @@ A modern note-taking application focused on a clean user experience.
 
 [View Repository](https://github.com/Jacob-droid-crypto/Modern-Notes-App)
 
-\</td>
-\</tr>
+\</td> \</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+\<tr> \<td width="50%" valign="top">
 
 \<h3 align="center">💼 Mini CRM\</h3>
 
@@ -205,5 +198,4 @@ My personal developer portfolio showcasing my projects and journey.
 
 **"Dream. Build. Innovate. Repeat."**
 
-\</div>
-
+</div>
